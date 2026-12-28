@@ -271,6 +271,4 @@ Por ser um MVP, o projeto deve ser usado **apenas em ambiente local**: o login Ã
 
 <div align="center">
 
-Feito com ðŸ’œ em Bauru, SP
-
 </div>
